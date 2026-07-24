@@ -1,0 +1,1292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Masjid Imam Muqbil Al Wadi | Bronx, NY</title>
+<meta name="description" content="A welcoming masjid in the Bronx offering daily prayers, Jumu'ah, Islamic classes, and community support — everyone is welcome to stop by.">
+<link rel="icon" href="assets/logo-icon.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Mosque",
+  "name": "Masjid Imam Muqbil Al Wadi",
+  "alternateName": "مسجد الإمام مقبل الوادي",
+  "url": "https://masjidimammuqbil.org",
+  "logo": "https://masjidimammuqbil.org/assets/logo-icon.png",
+  "image": "https://masjidimammuqbil.org/assets/logo-icon.png",
+  "telephone": "+1-914-316-6264",
+  "email": "info@masjidimammuqbil.org",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "615 E 180th St",
+    "addressLocality": "Bronx",
+    "addressRegion": "NY",
+    "postalCode": "10457",
+    "addressCountry": "US"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 40.8493259,
+    "longitude": -73.8909581
+  },
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Saturday", "Sunday"],
+      "description": "Open daily for the five obligatory prayers (Fajr, Dhuhr, Asr, Maghrib, Isha)"
+    },
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": "Friday",
+      "description": "Jumu'ah khutbah and congregational prayer at 1:00 PM"
+    }
+  ]
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800&family=Lato:ital,wght@0,300;0,400;0,600;0,700;1,400&family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          masjid: {
+            green: '#0C3B2E',
+            greendeep: '#082820',
+            gold: '#D4AF37',
+            goldlight: '#E7CB74',
+            cream: '#F7F3E9',
+            ink: '#222222',
+          }
+        },
+        fontFamily: {
+          display: ['Cinzel', 'serif'],
+          body: ['Lato', 'sans-serif'],
+          arabic: ['Amiri', 'serif'],
+        },
+      }
+    }
+  }
+</script>
+<style>
+  :root{ --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1); }
+  html{ scroll-behavior: smooth; }
+  body{ background-color:#F7F3E9; }
+
+  /* SVG grain/noise texture overlay */
+  .grain{ position:relative; }
+  .grain::after{
+    content:"";
+    position:absolute; inset:0;
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.05'/%3E%3C/svg%3E");
+    pointer-events:none; mix-blend-mode:overlay;
+  }
+
+  /* Layered radial gradient hero backdrop for dark sections */
+  .islamic-radials{
+    background-color:#0C3B2E;
+    background-image:
+      radial-gradient(ellipse 60% 50% at 15% 0%, rgba(212,175,55,0.16), transparent 60%),
+      radial-gradient(ellipse 50% 60% at 100% 100%, rgba(212,175,55,0.10), transparent 55%),
+      radial-gradient(ellipse 80% 60% at 50% 120%, rgba(8,40,32,0.9), transparent 60%);
+  }
+
+  /* Geometric pattern (repeating star/lattice) as a subtle background */
+  .pattern-lattice{
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='84' height='84' viewBox='0 0 84 84'%3E%3Cg fill='none' stroke='%23D4AF37' stroke-width='0.6' opacity='0.35'%3E%3Cpath d='M42 0 L84 42 L42 84 L0 42 Z'/%3E%3Cpath d='M42 12 L72 42 L42 72 L12 42 Z'/%3E%3Ccircle cx='42' cy='42' r='4'/%3E%3C/g%3E%3C/svg%3E");
+    background-size: 84px 84px;
+  }
+
+  .shadow-layered{
+    box-shadow:
+      0 1px 2px rgba(12,59,46,0.08),
+      0 8px 20px -6px rgba(12,59,46,0.25),
+      0 24px 48px -12px rgba(12,59,46,0.22);
+  }
+  .shadow-gold-glow{
+    box-shadow:
+      0 1px 2px rgba(212,175,55,0.15),
+      0 10px 30px -8px rgba(212,175,55,0.35);
+  }
+
+  .card-elevated{ transition: transform .45s var(--ease-spring), box-shadow .45s var(--ease-spring); }
+  .card-elevated:hover{ transform: translateY(-6px); }
+
+  .btn-primary{
+    transition: transform .35s var(--ease-spring), box-shadow .35s var(--ease-spring), background-color .3s ease;
+  }
+  .btn-primary:hover{ transform: translateY(-3px) scale(1.015); }
+  .btn-primary:active{ transform: translateY(-1px) scale(0.99); }
+
+  .link-underline{ position:relative; }
+  .link-underline::after{
+    content:""; position:absolute; left:0; bottom:-4px; width:0%; height:2px;
+    background: linear-gradient(90deg,#D4AF37,#E7CB74);
+    transition: width .4s var(--ease-spring);
+  }
+  .link-underline:hover::after, .link-underline:focus-visible::after{ width:100%; }
+
+  .fade-up{ opacity:0; transform: translateY(24px); transition: opacity .8s ease, transform .8s var(--ease-spring); }
+  .fade-up.in-view{ opacity:1; transform: translateY(0); }
+
+  ::selection{ background:#D4AF37; color:#0C3B2E; }
+
+  .arch-mask{
+    -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 500'%3E%3Cpath d='M0 500 V180 C0 70 90 0 200 0 C310 0 400 70 400 180 V500 Z'/%3E%3C/svg%3E");
+    mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 500'%3E%3Cpath d='M0 500 V180 C0 70 90 0 200 0 C310 0 400 70 400 180 V500 Z'/%3E%3C/svg%3E");
+    -webkit-mask-size: 100% 100%; mask-size: 100% 100%;
+    -webkit-mask-repeat: no-repeat; mask-repeat: no-repeat;
+  }
+
+  .img-tint{ position:relative; }
+  .img-tint img{ display:block; }
+  .img-tint::before{
+    content:""; position:absolute; inset:0;
+    background: linear-gradient(180deg, rgba(12,59,46,0.05), rgba(12,59,46,0.55));
+    mix-blend-mode:multiply;
+  }
+  .img-tint::after{
+    content:""; position:absolute; inset:0;
+    background: linear-gradient(to top, rgba(8,40,32,0.75), transparent 55%);
+  }
+
+  input:focus-visible, a:focus-visible, button:focus-visible{
+    outline: 2px solid #D4AF37; outline-offset: 3px;
+  }
+
+  summary{ list-style: none; }
+  summary::-webkit-details-marker{ display: none; }
+  details[open] summary ~ *{ animation: faq-reveal .35s ease; }
+  @keyframes faq-reveal{ from{ opacity: 0; transform: translateY(-4px);} to{ opacity: 1; transform: translateY(0);} }
+
+  .marquee-track{ animation: marquee 28s linear infinite; }
+  @keyframes marquee{ 0%{ transform: translateX(0);} 100%{ transform: translateX(-50%);} }
+
+  @media (min-width: 768px){
+    .marquee-track{ animation-duration: 38s; }
+  }
+</style>
+</head>
+<body class="font-body text-masjid-ink antialiased">
+
+<!-- ============ TOP INFO BAR ============ -->
+<div class="bg-masjid-greendeep text-masjid-cream/90 text-xs md:text-sm overflow-hidden">
+  <div class="max-w-7xl mx-auto px-4 py-2 flex items-center justify-between gap-4">
+    <div class="flex items-center gap-2 whitespace-nowrap overflow-hidden">
+      <svg class="w-3.5 h-3.5 text-masjid-gold flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a2 2 0 01-2.828 0l-4.243-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+      <a href="https://www.google.com/maps/search/?api=1&query=40.8493259,-73.8909581" target="_blank" rel="noopener" class="truncate hover:text-masjid-gold transition-colors">615 E 180th St, Bronx, NY 10457</a>
+    </div>
+    <div class="hidden sm:flex items-center gap-5">
+      <a href="tel:+19143166264" class="link-underline hover:text-masjid-gold transition-colors">(914) 316-6264</a>
+      <a href="mailto:info@masjidimammuqbil.org" class="link-underline hover:text-masjid-gold transition-colors">info@masjidimammuqbil.org</a>
+    </div>
+  </div>
+</div>
+
+<!-- ============ NAVBAR ============ -->
+<header id="navbar" class="sticky top-0 z-50 bg-masjid-cream/95 backdrop-blur border-b border-masjid-green/10 transition-shadow">
+  <nav class="max-w-7xl mx-auto px-4 flex items-center justify-between h-24 sm:h-28">
+    <a href="#top" class="flex items-center gap-3 group">
+      <img src="assets/logo-icon.png" alt="Masjid Imam Muqbil Al Wadi logo" class="h-16 w-16 sm:h-20 sm:w-20 object-contain" style="filter: drop-shadow(0 4px 10px rgba(12,59,46,0.25));">
+      <div class="leading-tight">
+        <div class="font-display font-bold text-masjid-green text-sm sm:text-base tracking-wide">MASJID IMAM</div>
+        <div class="font-display font-bold text-masjid-gold text-sm sm:text-base tracking-wide -mt-0.5">MUQBIL AL WADI</div>
+      </div>
+    </a>
+    <div class="hidden xl:flex items-center gap-5 font-semibold text-sm text-masjid-green">
+      <a href="#about" class="link-underline hover:text-masjid-gold transition-colors">About</a>
+      <a href="#prayer-times" class="link-underline hover:text-masjid-gold transition-colors">Prayer Times</a>
+      <a href="#hadith" class="link-underline hover:text-masjid-gold transition-colors">Reflections</a>
+      <a href="#programs" class="link-underline hover:text-masjid-gold transition-colors">Programs</a>
+      <a href="#imam" class="link-underline hover:text-masjid-gold transition-colors">Our Imam</a>
+      <a href="#faq" class="link-underline hover:text-masjid-gold transition-colors">FAQ</a>
+      <a href="#events" class="link-underline hover:text-masjid-gold transition-colors">Events</a>
+      <a href="#zakat" class="link-underline hover:text-masjid-gold transition-colors">Zakat</a>
+      <a href="#contact" class="link-underline hover:text-masjid-gold transition-colors">Contact</a>
+    </div>
+    <div class="flex items-center gap-3">
+      <a href="#donate" class="btn-primary hidden sm:inline-flex items-center gap-2 bg-masjid-gold text-masjid-greendeep font-display font-bold text-xs tracking-wider px-5 py-3 rounded-full shadow-gold-glow hover:bg-masjid-goldlight">
+        DONATE
+      </a>
+      <button id="menuBtn" aria-label="Open menu" aria-expanded="false" class="xl:hidden p-2 rounded-lg text-masjid-green hover:bg-masjid-green/5 transition-colors">
+        <svg class="w-7 h-7" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </button>
+    </div>
+  </nav>
+  <div id="mobileMenu" class="xl:hidden hidden flex-col gap-1 px-4 pb-5 font-semibold text-masjid-green bg-masjid-cream border-t border-masjid-green/10">
+    <a href="#about" class="py-3 border-b border-masjid-green/10">About</a>
+    <a href="#prayer-times" class="py-3 border-b border-masjid-green/10">Prayer Times</a>
+    <a href="#hadith" class="py-3 border-b border-masjid-green/10">Reflections</a>
+    <a href="#programs" class="py-3 border-b border-masjid-green/10">Programs</a>
+    <a href="#imam" class="py-3 border-b border-masjid-green/10">Our Imam</a>
+    <a href="#faq" class="py-3 border-b border-masjid-green/10">FAQ</a>
+    <a href="#events" class="py-3 border-b border-masjid-green/10">Events</a>
+    <a href="#zakat" class="py-3 border-b border-masjid-green/10">Zakat</a>
+    <a href="#contact" class="py-3">Contact</a>
+    <a href="#donate" class="mt-3 text-center bg-masjid-gold text-masjid-greendeep font-display font-bold text-xs tracking-wider px-5 py-3 rounded-full">DONATE</a>
+  </div>
+</header>
+
+<!-- ============ HERO ============ -->
+<section id="top" class="relative islamic-radials grain overflow-hidden">
+  <div class="pattern-lattice absolute inset-0 opacity-40"></div>
+  <div class="relative max-w-7xl mx-auto px-4 pt-16 pb-24 md:pt-24 md:pb-32 grid lg:grid-cols-2 gap-12 items-center">
+    <div class="relative z-10">
+      <div class="inline-flex items-center gap-2 bg-masjid-gold/10 border border-masjid-gold/30 rounded-full px-4 py-1.5 mb-6">
+        <span class="w-1.5 h-1.5 rounded-full bg-masjid-gold"></span>
+        <span class="text-masjid-gold text-xs font-semibold tracking-widest">WORSHIP &middot; KNOWLEDGE &middot; COMMUNITY &middot; SERVICE</span>
+      </div>
+      <h1 class="font-display font-extrabold text-masjid-cream text-4xl sm:text-5xl md:text-6xl leading-[1.08] tracking-[-0.02em]">
+        A Home for <span class="text-masjid-gold">Faith</span>,<br>
+        Learning &amp; Community
+      </h1>
+      <p class="font-arabic text-masjid-gold/90 text-2xl mt-5">مسجد الإمام مقبل الوادي</p>
+      <p class="text-masjid-cream/80 text-lg mt-5 max-w-xl leading-[1.7]">
+        Whether you're stopping in for Fajr, bringing your kids to weekend school, or just curious about Islam &mdash; you're welcome here. We're a small masjid with an open door.
+      </p>
+      <div class="flex flex-wrap gap-4 mt-9">
+        <a href="#prayer-times" class="btn-primary bg-masjid-gold text-masjid-greendeep font-display font-bold text-sm tracking-wide px-7 py-4 rounded-full shadow-gold-glow hover:bg-masjid-goldlight">
+          View Prayer Times
+        </a>
+        <a href="#about" class="btn-primary inline-flex items-center gap-2 border border-masjid-cream/30 text-masjid-cream font-display font-bold text-sm tracking-wide px-7 py-4 rounded-full hover:bg-masjid-cream/10 hover:border-masjid-cream/50">
+          Learn More
+        </a>
+      </div>
+    </div>
+    <div class="relative fade-up">
+      <div class="arch-mask relative aspect-[4/5] max-w-md mx-auto shadow-layered">
+        <img src="https://images.unsplash.com/photo-1512632578888-169bbbc64f33?auto=format&fit=crop&w=900&q=80" alt="Mosque exterior with minarets at dusk" class="w-full h-full object-cover">
+      </div>
+      <div class="absolute -bottom-6 -left-4 sm:-left-8 bg-masjid-cream rounded-2xl shadow-layered px-6 py-5 max-w-[240px]">
+        <p class="font-display font-bold text-masjid-green text-sm tracking-wide">Jumu'ah Khutbah</p>
+        <p class="text-masjid-ink/70 text-sm mt-1">Fridays &middot; 1:00 PM</p>
+      </div>
+    </div>
+  </div>
+  <svg class="relative block w-full text-masjid-cream" viewBox="0 0 1440 60" fill="currentColor" preserveAspectRatio="none"><path d="M0 60 C 240 0, 480 0, 720 30 C 960 60, 1200 60, 1440 20 L1440 60 Z"/></svg>
+</section>
+
+<!-- ============ ANNOUNCEMENT MARQUEE ============ -->
+<div class="bg-masjid-gold overflow-hidden py-2.5 border-y border-masjid-gold/40">
+  <div class="flex whitespace-nowrap marquee-track">
+    <div class="flex items-center gap-10 pr-10 font-display font-bold text-xs tracking-widest text-masjid-greendeep">
+      <span>JUMU'AH IS AT 1:00 PM EVERY FRIDAY</span>
+      <span>&#9670;</span>
+      <span>SIGN YOUR KIDS UP FOR WEEKEND SCHOOL</span>
+      <span>&#9670;</span>
+      <span>RAMADAN IFTAR SIGN-UPS ARE OPEN</span>
+      <span>&#9670;</span>
+      <span>NEED HELP WITH A JANAZAH? CALL US ANYTIME</span>
+      <span>&#9670;</span>
+    </div>
+    <div class="flex items-center gap-10 pr-10 font-display font-bold text-xs tracking-widest text-masjid-greendeep" aria-hidden="true">
+      <span>JUMU'AH IS AT 1:00 PM EVERY FRIDAY</span>
+      <span>&#9670;</span>
+      <span>SIGN YOUR KIDS UP FOR WEEKEND SCHOOL</span>
+      <span>&#9670;</span>
+      <span>RAMADAN IFTAR SIGN-UPS ARE OPEN</span>
+      <span>&#9670;</span>
+      <span>NEED HELP WITH A JANAZAH? CALL US ANYTIME</span>
+      <span>&#9670;</span>
+    </div>
+  </div>
+</div>
+
+<!-- ============ ABOUT ============ -->
+<section id="about" class="py-24 md:py-32 bg-masjid-cream">
+  <div class="max-w-7xl mx-auto px-4 grid lg:grid-cols-2 gap-16 items-center">
+    <div class="fade-up order-2 lg:order-1">
+      <span class="text-masjid-gold font-display font-bold text-xs tracking-[0.25em]">ABOUT OUR MASJID</span>
+      <h2 class="font-display font-extrabold text-masjid-green text-3xl sm:text-4xl mt-4 tracking-[-0.02em] leading-tight">
+        More Than a Building
+      </h2>
+      <p class="text-masjid-ink/75 text-lg mt-6 leading-[1.7]">
+        Masjid Imam Muqbil Al Wadi started because our community needed a place to pray, learn, and lean on each other &mdash; and it's grown into exactly that. You'll find people here at every stage of their journey with faith, and nobody's asked to explain themselves at the door.
+      </p>
+      <p class="text-masjid-ink/75 text-lg mt-4 leading-[1.7]">
+        We hold to the Qur'an and authentic Sunnah, and we try to make sure that shows up not just in our khutbahs but in how we treat each other, week after week.
+      </p>
+      <div class="grid grid-cols-2 gap-5 mt-10">
+        <div class="bg-white rounded-2xl p-5 shadow-layered card-elevated">
+          <p class="font-display font-extrabold text-3xl text-masjid-green">5x</p>
+          <p class="text-sm text-masjid-ink/60 mt-1">Daily Congregational Prayers</p>
+        </div>
+        <div class="bg-white rounded-2xl p-5 shadow-layered card-elevated">
+          <p class="font-display font-extrabold text-3xl text-masjid-green">100%</p>
+          <p class="text-sm text-masjid-ink/60 mt-1">Community Funded</p>
+        </div>
+      </div>
+    </div>
+    <div class="relative order-1 lg:order-2 fade-up">
+      <div class="img-tint rounded-3xl overflow-hidden shadow-layered aspect-[5/4]">
+        <img src="https://images.unsplash.com/photo-1590075865003-e48277faa558?auto=format&fit=crop&w=1000&q=80" alt="Golden domed mosque architecture" class="w-full h-full object-cover">
+      </div>
+      <div class="absolute inset-0 rounded-3xl ring-1 ring-masjid-gold/30 pointer-events-none"></div>
+      <div class="hidden sm:block absolute -top-6 -right-6 w-28 h-28 rounded-2xl overflow-hidden shadow-layered ring-4 ring-masjid-cream">
+        <img src="https://images.unsplash.com/photo-1670514862391-df20ad00b330?auto=format&fit=crop&w=300&q=80" alt="Domed ceiling with arches" class="w-full h-full object-cover">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PRAYER TIMES ============ -->
+<section id="prayer-times" class="relative islamic-radials grain py-24 md:py-32 overflow-hidden">
+  <div class="pattern-lattice absolute inset-0 opacity-30"></div>
+  <div class="relative max-w-7xl mx-auto px-4">
+    <div class="text-center max-w-2xl mx-auto fade-up">
+      <div id="hijriBadge" class="flex flex-wrap items-center justify-center gap-2 bg-masjid-cream/[0.06] border border-masjid-gold/25 rounded-full px-4 py-1.5 mb-6 mx-auto w-fit text-xs font-semibold tracking-wide text-masjid-cream/80">
+        <span id="hijriDate">&nbsp;</span>
+        <span id="ramadanCountdown" class="text-masjid-gold"></span>
+      </div>
+      <span class="text-masjid-gold font-display font-bold text-xs tracking-[0.25em]">SALAH TIMES</span>
+      <h2 class="font-display font-extrabold text-masjid-cream text-3xl sm:text-4xl mt-4 tracking-[-0.02em]">Today's Prayer Schedule</h2>
+      <p class="text-masjid-cream/70 mt-4 leading-[1.7]">Iqama (congregation) times are fixed by the masjid. Adhan times shift daily with the sun and update automatically below.</p>
+    </div>
+
+    <div class="grid grid-cols-2 md:grid-cols-5 gap-4 mt-14">
+      <div class="bg-masjid-cream/[0.06] backdrop-blur border border-masjid-gold/20 rounded-2xl p-6 text-center card-elevated hover:border-masjid-gold/50">
+        <p class="font-arabic text-masjid-gold text-xl">الفجر</p>
+        <p class="font-display font-bold text-masjid-cream mt-2 tracking-wide">FAJR</p>
+        <p class="text-masjid-gold text-2xl font-display font-bold mt-3">4:30 <span class="text-sm">AM</span></p>
+        <p id="adhanFajr" class="text-masjid-cream/40 text-xs mt-1.5">Adhan &mdash;</p>
+      </div>
+      <div class="bg-masjid-cream/[0.06] backdrop-blur border border-masjid-gold/20 rounded-2xl p-6 text-center card-elevated hover:border-masjid-gold/50">
+        <p class="font-arabic text-masjid-gold text-xl">الظهر</p>
+        <p class="font-display font-bold text-masjid-cream mt-2 tracking-wide">DHUHR</p>
+        <p class="text-masjid-gold text-2xl font-display font-bold mt-3">1:30 <span class="text-sm">PM</span></p>
+        <p id="adhanDhuhr" class="text-masjid-cream/40 text-xs mt-1.5">Adhan &mdash;</p>
+      </div>
+      <div class="bg-masjid-cream/[0.06] backdrop-blur border border-masjid-gold/20 rounded-2xl p-6 text-center card-elevated hover:border-masjid-gold/50">
+        <p class="font-arabic text-masjid-gold text-xl">العصر</p>
+        <p class="font-display font-bold text-masjid-cream mt-2 tracking-wide">ASR</p>
+        <p class="text-masjid-gold text-2xl font-display font-bold mt-3">5:15 <span class="text-sm">PM</span></p>
+        <p id="adhanAsr" class="text-masjid-cream/40 text-xs mt-1.5">Adhan &mdash;</p>
+      </div>
+      <div class="bg-masjid-cream/[0.06] backdrop-blur border border-masjid-gold/20 rounded-2xl p-6 text-center card-elevated hover:border-masjid-gold/50">
+        <p class="font-arabic text-masjid-gold text-xl">المغرب</p>
+        <p class="font-display font-bold text-masjid-cream mt-2 tracking-wide">MAGHRIB</p>
+        <p class="text-masjid-gold text-2xl font-display font-bold mt-3">8:30 <span class="text-sm">PM</span></p>
+        <p id="adhanMaghrib" class="text-masjid-cream/40 text-xs mt-1.5">Adhan &mdash;</p>
+      </div>
+      <div class="col-span-2 md:col-span-1 bg-masjid-gold/95 rounded-2xl p-6 text-center card-elevated shadow-gold-glow">
+        <p class="font-arabic text-masjid-greendeep text-xl">العشاء</p>
+        <p class="font-display font-bold text-masjid-greendeep mt-2 tracking-wide">ISHA</p>
+        <p class="text-masjid-greendeep text-2xl font-display font-bold mt-3">10:15 <span class="text-sm">PM</span></p>
+        <p id="adhanIsha" class="text-masjid-greendeep/50 text-xs mt-1.5">Adhan &mdash;</p>
+      </div>
+    </div>
+    <p id="adhanMeta" class="text-center text-masjid-cream/40 text-xs mt-4"></p>
+
+    <div class="mt-6 bg-masjid-cream/[0.06] backdrop-blur border border-masjid-gold/20 rounded-2xl p-6 flex flex-col sm:flex-row items-center justify-between gap-4">
+      <div class="flex items-center gap-4">
+        <div class="w-11 h-11 rounded-full bg-masjid-gold/15 flex items-center justify-center flex-shrink-0">
+          <svg class="w-5 h-5 text-masjid-gold" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M17 20h5v-2a4 4 0 00-3-3.87M9 20H4v-2a4 4 0 013-3.87m6-1.13a4 4 0 100-8 4 4 0 000 8zm6 3.13a4 4 0 00-3-3.87"/></svg>
+        </div>
+        <div>
+          <p class="font-display font-bold text-masjid-cream tracking-wide">JUMU'AH (FRIDAY)</p>
+          <p class="text-masjid-cream/60 text-sm mt-0.5">Khutbah begins 1:00 PM</p>
+        </div>
+      </div>
+      <a href="#contact" class="link-underline text-masjid-gold font-semibold text-sm">Confirm today's times &rarr;</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ HADITH ============ -->
+<section id="hadith" class="py-24 md:py-32 bg-white">
+  <div class="max-w-4xl mx-auto px-4">
+    <div class="text-center max-w-2xl mx-auto fade-up">
+      <span class="text-masjid-gold font-display font-bold text-xs tracking-[0.25em]">WORDS TO REFLECT ON</span>
+      <h2 class="font-display font-extrabold text-masjid-green text-3xl sm:text-4xl mt-4 tracking-[-0.02em]">Qur'an &amp; Hadith</h2>
+      <p class="text-masjid-ink/70 mt-4 leading-[1.7]">Pulled live from the Qur'an and Sahih al-Bukhari &mdash; a new verse or hadith every 30 seconds.</p>
+    </div>
+
+    <div class="relative mt-14 bg-masjid-cream rounded-3xl shadow-layered border border-masjid-green/5 overflow-hidden fade-up">
+      <div class="h-1 bg-masjid-green/10">
+        <div id="hadithProgress" class="h-full w-full bg-masjid-gold origin-left" style="transform: scaleX(0);"></div>
+      </div>
+
+      <div class="p-8 md:p-12">
+        <div id="hadithContent" style="transition: opacity .4s ease;">
+          <span id="hadithType" class="inline-block bg-masjid-green/10 text-masjid-green font-display font-bold text-xs tracking-[0.2em] px-3 py-1.5 rounded-full mb-5">HADITH</span>
+          <p id="hadithArabic" dir="rtl" lang="ar" class="font-arabic text-masjid-green text-2xl md:text-3xl leading-[2] min-h-[2.5em]">&hellip;</p>
+          <p id="hadithEnglish" class="text-masjid-ink/80 text-lg mt-6 leading-[1.8] min-h-[2em]">Loading&hellip;</p>
+        </div>
+        <div class="flex items-center justify-between flex-wrap gap-4 mt-8 pt-6 border-t border-masjid-green/10">
+          <p id="hadithRef" class="font-display font-bold text-masjid-green text-sm tracking-wide">SAHIH AL-BUKHARI</p>
+          <div class="flex items-center gap-3">
+            <button id="hadithPause" aria-label="Pause auto-rotate" aria-pressed="false" class="btn-primary w-10 h-10 rounded-full bg-masjid-green/10 text-masjid-green flex items-center justify-center hover:bg-masjid-green hover:text-masjid-cream">
+              <svg id="hadithPauseIcon" class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M6 5h4v14H6zM14 5h4v14h-4z"/></svg>
+              <svg id="hadithPlayIcon" class="w-4 h-4 hidden" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+            </button>
+            <button id="hadithNext" class="btn-primary inline-flex items-center gap-2 bg-masjid-green text-masjid-cream font-display font-bold text-xs tracking-wide px-5 py-2.5 rounded-full hover:bg-masjid-greendeep">
+              Next One
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PROGRAMS (Brand Pillars) ============ -->
+<section id="programs" class="py-24 md:py-32 bg-masjid-cream">
+  <div class="max-w-7xl mx-auto px-4">
+    <div class="text-center max-w-2xl mx-auto fade-up">
+      <span class="text-masjid-gold font-display font-bold text-xs tracking-[0.25em]">WHAT WE'RE ABOUT</span>
+      <h2 class="font-display font-extrabold text-masjid-green text-3xl sm:text-4xl mt-4 tracking-[-0.02em]">Four Things We Care About</h2>
+      <p class="text-masjid-ink/70 mt-4 leading-[1.7]">Everything we run at the masjid, from Fajr to the food pantry, comes back to one of these four.</p>
+    </div>
+
+    <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6 mt-16">
+      <div class="group bg-white rounded-2xl p-8 shadow-layered card-elevated border border-masjid-green/5">
+        <div class="w-14 h-14 rounded-xl bg-masjid-green flex items-center justify-center mb-6 group-hover:bg-masjid-gold transition-colors duration-300">
+          <svg class="w-7 h-7 text-masjid-gold group-hover:text-masjid-greendeep transition-colors duration-300" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.6"><path stroke-linecap="round" stroke-linejoin="round" d="M3 21h18M5 21V10l7-6 7 6v11M9 21v-6h6v6"/></svg>
+        </div>
+        <h3 class="font-display font-bold text-masjid-green text-lg tracking-wide">WORSHIP</h3>
+        <p class="text-masjid-ink/60 text-sm mt-2 leading-[1.7]">Five prayers a day, every day, plus Jumu'ah on Fridays. This is why we're here.</p>
+      </div>
+      <div class="group bg-white rounded-2xl p-8 shadow-layered card-elevated border border-masjid-green/5">
+        <div class="w-14 h-14 rounded-xl bg-masjid-green flex items-center justify-center mb-6 group-hover:bg-masjid-gold transition-colors duration-300">
+          <svg class="w-7 h-7 text-masjid-gold group-hover:text-masjid-greendeep transition-colors duration-300" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.6"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.746 0 3.332.477 4.5 1.253v13C19.832 18.477 18.246 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"/></svg>
+        </div>
+        <h3 class="font-display font-bold text-masjid-green text-lg tracking-wide">KNOWLEDGE</h3>
+        <p class="text-masjid-ink/60 text-sm mt-2 leading-[1.7]">Qur'an classes, weekend school for the kids, and regular halaqas for anyone who wants to learn more.</p>
+      </div>
+      <div class="group bg-white rounded-2xl p-8 shadow-layered card-elevated border border-masjid-green/5">
+        <div class="w-14 h-14 rounded-xl bg-masjid-green flex items-center justify-center mb-6 group-hover:bg-masjid-gold transition-colors duration-300">
+          <svg class="w-7 h-7 text-masjid-gold group-hover:text-masjid-greendeep transition-colors duration-300" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.6"><path stroke-linecap="round" stroke-linejoin="round" d="M17 20h5v-2a4 4 0 00-3-3.87M9 20H4v-2a4 4 0 013-3.87m6-1.13a4 4 0 10-4-4 4 4 0 004 4zm-8 0a4 4 0 10-4-4 4 4 0 004 4z"/></svg>
+        </div>
+        <h3 class="font-display font-bold text-masjid-green text-lg tracking-wide">COMMUNITY</h3>
+        <p class="text-masjid-ink/60 text-sm mt-2 leading-[1.7]">Potlucks, youth nights, and a lot of people who'll know your name after the first visit.</p>
+      </div>
+      <div class="group bg-white rounded-2xl p-8 shadow-layered card-elevated border border-masjid-green/5">
+        <div class="w-14 h-14 rounded-xl bg-masjid-green flex items-center justify-center mb-6 group-hover:bg-masjid-gold transition-colors duration-300">
+          <svg class="w-7 h-7 text-masjid-gold group-hover:text-masjid-greendeep transition-colors duration-300" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.6"><path stroke-linecap="round" stroke-linejoin="round" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/></svg>
+        </div>
+        <h3 class="font-display font-bold text-masjid-green text-lg tracking-wide">SERVICE</h3>
+        <p class="text-masjid-ink/60 text-sm mt-2 leading-[1.7]">Our food pantry, help with janazah arrangements, and a shoulder to lean on when things are hard.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ IMAM ============ -->
+<section id="imam" class="py-24 md:py-32 bg-white">
+  <div class="max-w-7xl mx-auto px-4 grid lg:grid-cols-5 gap-16 items-center">
+    <div class="lg:col-span-2 relative fade-up">
+      <div class="img-tint rounded-3xl overflow-hidden shadow-layered aspect-[4/5] max-w-sm mx-auto">
+        <img src="https://images.unsplash.com/photo-1574246604907-db69e30ddb97?auto=format&fit=crop&w=800&q=80" alt="Imam leading congregational prayer" class="w-full h-full object-cover">
+      </div>
+      <div class="absolute inset-0 max-w-sm mx-auto rounded-3xl ring-1 ring-masjid-gold/30 pointer-events-none"></div>
+    </div>
+    <div class="lg:col-span-3 fade-up">
+      <span class="text-masjid-gold font-display font-bold text-xs tracking-[0.25em]">OUR IMAM</span>
+      <h2 class="font-display font-extrabold text-masjid-green text-3xl sm:text-4xl mt-4 tracking-[-0.02em]">Sheikh Sulayman Kebbeh</h2>
+      <p class="text-masjid-ink/75 text-lg mt-6 leading-[1.7]">
+        "What I teach here comes from the Qur'an and the example of Prophet Muhammad (peace be upon him) &mdash; taught with patience and without complication. That's the standard I try to hold myself to, every single day."
+      </p>
+      <p class="text-masjid-ink/75 text-lg mt-4 leading-[1.7]">
+        "I lead the five prayers, deliver the Friday khutbah, teach our weekly halaqas, and if you ever need to talk something through, my door is open."
+      </p>
+      <blockquote class="mt-8 border-l-4 border-masjid-gold pl-6 py-2">
+        <p class="font-display text-masjid-green text-xl italic leading-relaxed">"A place of worship, learning, community and service."</p>
+      </blockquote>
+      <div class="flex flex-wrap gap-8 mt-10">
+        <div>
+          <p class="font-display font-extrabold text-2xl text-masjid-green">Daily</p>
+          <p class="text-sm text-masjid-ink/60 mt-1">Halaqas &amp; Qur'an Study</p>
+        </div>
+        <div>
+          <p class="font-display font-extrabold text-2xl text-masjid-green">Weekly</p>
+          <p class="text-sm text-masjid-ink/60 mt-1">Jumu'ah Khutbah</p>
+        </div>
+        <div>
+          <p class="font-display font-extrabold text-2xl text-masjid-green">Always</p>
+          <p class="text-sm text-masjid-ink/60 mt-1">Open Door Counsel</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TWO HOLY MOSQUES ============ -->
+<section id="holy-mosques" class="relative islamic-radials grain py-24 md:py-32 overflow-hidden">
+  <div class="pattern-lattice absolute inset-0 opacity-30"></div>
+  <div class="relative max-w-7xl mx-auto px-4">
+    <div class="text-center max-w-2xl mx-auto fade-up">
+      <span class="text-masjid-gold font-display font-bold text-xs tracking-[0.25em]">WHERE IT ALL STARTED</span>
+      <h2 class="font-display font-extrabold text-masjid-cream text-3xl sm:text-4xl mt-4 tracking-[-0.02em]">The Two Sacred Mosques</h2>
+      <p class="text-masjid-cream/70 mt-4 leading-[1.7]">No matter how small our masjid is, we're connected to these two &mdash; the sacred Ka'bah in Makkah, and the mosque of the Prophet (peace be upon him) in Madinah. Every masjid owes something to them.</p>
+    </div>
+
+    <div class="grid sm:grid-cols-2 gap-6 mt-16">
+      <div class="group relative fade-up">
+        <div class="img-tint rounded-3xl overflow-hidden shadow-layered aspect-[4/3]">
+          <img src="https://images.unsplash.com/photo-1565019001609-0e34a6a22189?auto=format&fit=crop&w=1000&q=80" alt="Masjid al-Haram surrounding the Kaaba in Makkah" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+        </div>
+        <div class="absolute inset-0 rounded-3xl ring-1 ring-masjid-gold/30 pointer-events-none"></div>
+        <div class="absolute bottom-0 left-0 right-0 p-7 z-10">
+          <p class="font-arabic text-masjid-gold text-xl">المسجد الحرام</p>
+          <p class="font-display font-bold text-masjid-cream text-xl tracking-wide mt-1">MASJID AL-HARAM</p>
+          <p class="text-masjid-cream/70 text-sm mt-1">Makkah, Saudi Arabia &middot; The holiest site in Islam</p>
+        </div>
+      </div>
+      <div class="group relative fade-up">
+        <div class="img-tint rounded-3xl overflow-hidden shadow-layered aspect-[4/3]">
+          <img src="https://images.unsplash.com/photo-1646424857576-2a66db82a65c?auto=format&fit=crop&w=1000&q=80" alt="Masjid an-Nabawi with its iconic green dome in Madinah" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+        </div>
+        <div class="absolute inset-0 rounded-3xl ring-1 ring-masjid-gold/30 pointer-events-none"></div>
+        <div class="absolute bottom-0 left-0 right-0 p-7 z-10">
+          <p class="font-arabic text-masjid-gold text-xl">المسجد النبوي</p>
+          <p class="font-display font-bold text-masjid-cream text-xl tracking-wide mt-1">MASJID AN-NABAWI</p>
+          <p class="text-masjid-cream/70 text-sm mt-1">Madinah, Saudi Arabia &middot; The Mosque of the Prophet (peace be upon him)</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section id="faq" class="py-24 md:py-32 bg-masjid-cream">
+  <div class="max-w-3xl mx-auto px-4">
+    <div class="text-center max-w-2xl mx-auto fade-up">
+      <span class="text-masjid-gold font-display font-bold text-xs tracking-[0.25em]">NEW TO THE MASJID?</span>
+      <h2 class="font-display font-extrabold text-masjid-green text-3xl sm:text-4xl mt-4 tracking-[-0.02em]">Good to Know Before You Visit</h2>
+      <p class="text-masjid-ink/70 mt-4 leading-[1.7]">Whether you're Muslim, curious, or just visiting for the first time &mdash; here's what to expect.</p>
+    </div>
+
+    <div class="mt-14 space-y-4 fade-up">
+      <details class="group bg-white rounded-2xl shadow-layered border border-masjid-green/5 overflow-hidden" open>
+        <summary class="flex items-center justify-between gap-4 px-6 py-5 cursor-pointer font-display font-bold text-masjid-green list-none">
+          <span>Is everyone welcome, even if I'm not Muslim?</span>
+          <svg class="w-5 h-5 text-masjid-gold flex-shrink-0 transition-transform duration-300 group-open:rotate-180" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+        </summary>
+        <p class="px-6 pb-6 text-masjid-ink/70 leading-[1.7]">Absolutely. Visitors, neighbors, and anyone curious about Islam are welcome to sit in, ask questions, or just observe. You don't need to be Muslim or know anything about prayer to come by.</p>
+      </details>
+
+      <details class="group bg-white rounded-2xl shadow-layered border border-masjid-green/5 overflow-hidden">
+        <summary class="flex items-center justify-between gap-4 px-6 py-5 cursor-pointer font-display font-bold text-masjid-green list-none">
+          <span>What should I wear?</span>
+          <svg class="w-5 h-5 text-masjid-gold flex-shrink-0 transition-transform duration-300 group-open:rotate-180" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+        </summary>
+        <p class="px-6 pb-6 text-masjid-ink/70 leading-[1.7]">Loose, modest clothing that covers the shoulders and knees works for everyone. Women may want to bring a scarf to cover their hair while inside, though we usually have spares at the door if you forget one.</p>
+      </details>
+
+      <details class="group bg-white rounded-2xl shadow-layered border border-masjid-green/5 overflow-hidden">
+        <summary class="flex items-center justify-between gap-4 px-6 py-5 cursor-pointer font-display font-bold text-masjid-green list-none">
+          <span>Do I need to take my shoes off?</span>
+          <svg class="w-5 h-5 text-masjid-gold flex-shrink-0 transition-transform duration-300 group-open:rotate-180" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+        </summary>
+        <p class="px-6 pb-6 text-masjid-ink/70 leading-[1.7]">Yes &mdash; shoes come off before stepping onto the prayer carpet, same as most homes. There's a shelf by the entrance to leave them, and it's completely normal, not a big production.</p>
+      </details>
+
+      <details class="group bg-white rounded-2xl shadow-layered border border-masjid-green/5 overflow-hidden">
+        <summary class="flex items-center justify-between gap-4 px-6 py-5 cursor-pointer font-display font-bold text-masjid-green list-none">
+          <span>Is there a space for women to pray?</span>
+          <svg class="w-5 h-5 text-masjid-gold flex-shrink-0 transition-transform duration-300 group-open:rotate-180" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+        </summary>
+        <p class="px-6 pb-6 text-masjid-ink/70 leading-[1.7]">Yes, we have a dedicated area for women at every prayer, including Jumu'ah. Just ask anyone at the door and they'll point you the right way.</p>
+      </details>
+
+      <details class="group bg-white rounded-2xl shadow-layered border border-masjid-green/5 overflow-hidden">
+        <summary class="flex items-center justify-between gap-4 px-6 py-5 cursor-pointer font-display font-bold text-masjid-green list-none">
+          <span>What actually happens at Jumu'ah?</span>
+          <svg class="w-5 h-5 text-masjid-gold flex-shrink-0 transition-transform duration-300 group-open:rotate-180" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+        </summary>
+        <p class="px-6 pb-6 text-masjid-ink/70 leading-[1.7]">Everyone sits down for a short sermon (khutbah) from Sheikh Sulayman, then stands for a brief congregational prayer right after. Start to finish it's usually under an hour. Show up a few minutes early to find a spot.</p>
+      </details>
+
+      <details class="group bg-white rounded-2xl shadow-layered border border-masjid-green/5 overflow-hidden">
+        <summary class="flex items-center justify-between gap-4 px-6 py-5 cursor-pointer font-display font-bold text-masjid-green list-none">
+          <span>Can I bring my kids?</span>
+          <svg class="w-5 h-5 text-masjid-gold flex-shrink-0 transition-transform duration-300 group-open:rotate-180" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+        </summary>
+        <p class="px-6 pb-6 text-masjid-ink/70 leading-[1.7]">Of course &mdash; kids are part of the community here, not a distraction from it. We also run a weekend Islamic school if you're looking for something regular for them.</p>
+      </details>
+
+      <details class="group bg-white rounded-2xl shadow-layered border border-masjid-green/5 overflow-hidden">
+        <summary class="flex items-center justify-between gap-4 px-6 py-5 cursor-pointer font-display font-bold text-masjid-green list-none">
+          <span>Is there parking nearby?</span>
+          <svg class="w-5 h-5 text-masjid-gold flex-shrink-0 transition-transform duration-300 group-open:rotate-180" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+        </summary>
+        <p class="px-6 pb-6 text-masjid-ink/70 leading-[1.7]">Street parking is available around E 180th St. Fridays get tight closer to khutbah time, so it helps to arrive a little early, especially for Jumu'ah.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ============ EVENTS ============ -->
+<section id="events" class="py-24 md:py-32 bg-white">
+  <div class="max-w-7xl mx-auto px-4">
+    <div class="text-center max-w-2xl mx-auto fade-up">
+      <span class="text-masjid-gold font-display font-bold text-xs tracking-[0.25em]">WHAT'S GOING ON</span>
+      <h2 class="font-display font-extrabold text-masjid-green text-3xl sm:text-4xl mt-4 tracking-[-0.02em]">Coming Up at the Masjid</h2>
+    </div>
+
+    <div class="grid md:grid-cols-3 gap-6 mt-16">
+      <div class="bg-masjid-cream rounded-2xl overflow-hidden shadow-layered card-elevated">
+        <div class="bg-masjid-green px-6 py-5 flex items-center justify-between">
+          <div>
+            <p class="text-masjid-gold text-xs font-display font-bold tracking-widest">FRIDAY</p>
+            <p class="text-masjid-cream font-display font-extrabold text-2xl">JUM'UAH</p>
+          </div>
+          <svg class="w-9 h-9 text-masjid-gold/70" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
+        </div>
+        <div class="p-6">
+          <h3 class="font-display font-bold text-masjid-green text-lg">Jumu'ah Khutbah &amp; Salah</h3>
+          <p class="text-masjid-ink/60 text-sm mt-2 leading-[1.7]">Our weekly khutbah followed by prayer. Bring the kids &mdash; we've got space for everyone.</p>
+          <p class="text-masjid-gold font-semibold text-sm mt-4">1:00 PM &mdash; Khutbah begins</p>
+        </div>
+      </div>
+      <div class="bg-masjid-cream rounded-2xl overflow-hidden shadow-layered card-elevated">
+        <div class="bg-masjid-green px-6 py-5 flex items-center justify-between">
+          <div>
+            <p class="text-masjid-gold text-xs font-display font-bold tracking-widest">WEEKENDS</p>
+            <p class="text-masjid-cream font-display font-extrabold text-2xl">SUNDAY SCHOOL</p>
+          </div>
+          <svg class="w-9 h-9 text-masjid-gold/70" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.746 0 3.332.477 4.5 1.253v13C19.832 18.477 18.246 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"/></svg>
+        </div>
+        <div class="p-6">
+          <h3 class="font-display font-bold text-masjid-green text-lg">Weekend Islamic School</h3>
+          <p class="text-masjid-ink/60 text-sm mt-2 leading-[1.7]">Qur'an, Arabic, and the basics of the deen, taught to kids ages 5 to 15 in a way that actually sticks.</p>
+          <p class="text-masjid-gold font-semibold text-sm mt-4">Enrolling now &mdash; ask at the front desk</p>
+        </div>
+      </div>
+      <div class="bg-masjid-cream rounded-2xl overflow-hidden shadow-layered card-elevated">
+        <div class="bg-masjid-green px-6 py-5 flex items-center justify-between">
+          <div>
+            <p class="text-masjid-gold text-xs font-display font-bold tracking-widest">MONTHLY</p>
+            <p class="text-masjid-cream font-display font-extrabold text-2xl">FOOD PANTRY</p>
+          </div>
+          <svg class="w-9 h-9 text-masjid-gold/70" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4"/></svg>
+        </div>
+        <div class="p-6">
+          <h3 class="font-display font-bold text-masjid-green text-lg">Community Food Pantry</h3>
+          <p class="text-masjid-ink/60 text-sm mt-2 leading-[1.7]">Free groceries, no questions asked, on the first Saturday of every month.</p>
+          <p class="text-masjid-gold font-semibold text-sm mt-4">We could always use more hands</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ZAKAT CALCULATOR ============ -->
+<section id="zakat" class="py-24 md:py-32 bg-masjid-cream">
+  <div class="max-w-3xl mx-auto px-4">
+    <div class="text-center max-w-2xl mx-auto fade-up">
+      <span class="text-masjid-gold font-display font-bold text-xs tracking-[0.25em]">GIVE WHAT'S DUE</span>
+      <h2 class="font-display font-extrabold text-masjid-green text-3xl sm:text-4xl mt-4 tracking-[-0.02em]">Zakat Calculator</h2>
+      <p class="text-masjid-ink/70 mt-4 leading-[1.7]">A quick estimate of your annual zakat &mdash; 2.5% of wealth that's been in your possession for a full lunar year, once it clears the nisab threshold.</p>
+    </div>
+
+    <details class="group mt-8 bg-white rounded-2xl shadow-layered border border-masjid-green/5 overflow-hidden fade-up">
+      <summary class="flex items-center justify-between gap-4 px-6 py-5 cursor-pointer font-display font-bold text-masjid-green list-none">
+        <span class="flex items-center gap-2">
+          <svg class="w-5 h-5 text-masjid-gold flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+          What is Zakat &amp; how do I use this calculator?
+        </span>
+        <svg class="w-5 h-5 text-masjid-gold flex-shrink-0 transition-transform duration-300 group-open:rotate-180" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+      </summary>
+      <div class="px-6 pb-6 text-masjid-ink/70 leading-[1.7] space-y-4">
+        <div>
+          <p class="font-display font-bold text-masjid-green text-sm tracking-wide mb-1">WHAT IS ZAKAT?</p>
+          <p>Zakat is one of the five pillars of Islam &mdash; a yearly obligation to give 2.5% of your qualifying wealth to those in need, but only once that wealth has been in your possession for a full lunar year and it's above a minimum amount called the <strong>nisab</strong>. It's not the same as general sadaqah (voluntary charity), which has no fixed rate or threshold.</p>
+        </div>
+        <div>
+          <p class="font-display font-bold text-masjid-green text-sm tracking-wide mb-1">WHAT COUNTS AS NISAB?</p>
+          <p>Nisab is usually set at the value of 612.36 grams of silver (some scholars use 87.48 grams of gold instead, which is a higher threshold). If your total zakatable wealth is at or above that value, zakat is due. This calculator uses the silver standard, since it's the lower and more commonly recommended figure.</p>
+        </div>
+        <div>
+          <p class="font-display font-bold text-masjid-green text-sm tracking-wide mb-1">HOW TO USE THIS CALCULATOR</p>
+          <ol class="list-decimal list-inside space-y-1.5">
+            <li>Pick the currency you're entering values in from the dropdown below.</li>
+            <li>Fill in each asset field &mdash; cash, gold/silver value, investments, business inventory, and money owed to you. Leave anything that doesn't apply blank.</li>
+            <li>Enter any short-term debts you owe right now (these get subtracted from your total).</li>
+            <li>Optionally, enter today's silver price per gram in your chosen currency &mdash; this lets the calculator check your total against the nisab threshold. You can usually find this with a quick search for "silver price per gram" in your currency.</li>
+            <li>Click <strong>Calculate Zakat</strong> to see your zakatable wealth, your nisab threshold, and the zakat due.</li>
+          </ol>
+        </div>
+        <p class="text-xs text-masjid-ink/40">Note: this tool does not convert between currencies &mdash; it simply labels your results in whichever currency you select. Enter all figures in that same currency.</p>
+      </div>
+    </details>
+
+    <div class="mt-6 bg-white rounded-3xl shadow-layered border border-masjid-green/5 p-8 md:p-10 fade-up">
+      <div class="mb-8">
+        <label class="block text-sm font-semibold text-masjid-green mb-2">Currency</label>
+        <select id="zCurrency" class="w-full sm:w-64 rounded-xl border border-masjid-green/15 px-4 py-3 text-sm focus:border-masjid-gold transition-colors bg-white">
+          <option value="USD">USD &mdash; US Dollar</option>
+          <option value="GBP">GBP &mdash; British Pound</option>
+          <option value="EUR">EUR &mdash; Euro</option>
+          <option value="CAD">CAD &mdash; Canadian Dollar</option>
+          <option value="AUD">AUD &mdash; Australian Dollar</option>
+          <option value="INR">INR &mdash; Indian Rupee</option>
+          <option value="PKR">PKR &mdash; Pakistani Rupee</option>
+          <option value="BDT">BDT &mdash; Bangladeshi Taka</option>
+          <option value="NGN">NGN &mdash; Nigerian Naira</option>
+          <option value="ZAR">ZAR &mdash; South African Rand</option>
+          <option value="MYR">MYR &mdash; Malaysian Ringgit</option>
+          <option value="IDR">IDR &mdash; Indonesian Rupiah</option>
+          <option value="SAR">SAR &mdash; Saudi Riyal</option>
+          <option value="AED">AED &mdash; UAE Dirham</option>
+          <option value="EGP">EGP &mdash; Egyptian Pound</option>
+          <option value="TRY">TRY &mdash; Turkish Lira</option>
+        </select>
+      </div>
+
+      <p class="font-display font-bold text-masjid-green text-sm tracking-wide mb-5">ASSETS</p>
+      <div class="grid sm:grid-cols-2 gap-5">
+        <div>
+          <label class="block text-sm font-semibold text-masjid-green mb-2">Cash &amp; bank balances</label>
+          <input type="number" min="0" inputmode="decimal" id="zCash" placeholder="0" class="w-full rounded-xl border border-masjid-green/15 px-4 py-3 text-sm focus:border-masjid-gold transition-colors">
+        </div>
+        <div>
+          <label class="block text-sm font-semibold text-masjid-green mb-2">Gold &amp; silver (market value)</label>
+          <input type="number" min="0" inputmode="decimal" id="zGoldSilver" placeholder="0" class="w-full rounded-xl border border-masjid-green/15 px-4 py-3 text-sm focus:border-masjid-gold transition-colors">
+        </div>
+        <div>
+          <label class="block text-sm font-semibold text-masjid-green mb-2">Investments &amp; stocks</label>
+          <input type="number" min="0" inputmode="decimal" id="zInvestments" placeholder="0" class="w-full rounded-xl border border-masjid-green/15 px-4 py-3 text-sm focus:border-masjid-gold transition-colors">
+        </div>
+        <div>
+          <label class="block text-sm font-semibold text-masjid-green mb-2">Business inventory</label>
+          <input type="number" min="0" inputmode="decimal" id="zBusiness" placeholder="0" class="w-full rounded-xl border border-masjid-green/15 px-4 py-3 text-sm focus:border-masjid-gold transition-colors">
+        </div>
+        <div>
+          <label class="block text-sm font-semibold text-masjid-green mb-2">Money owed to you</label>
+          <input type="number" min="0" inputmode="decimal" id="zReceivables" placeholder="0" class="w-full rounded-xl border border-masjid-green/15 px-4 py-3 text-sm focus:border-masjid-gold transition-colors">
+        </div>
+        <div>
+          <label class="block text-sm font-semibold text-masjid-green mb-2">Debts you owe now</label>
+          <input type="number" min="0" inputmode="decimal" id="zDebts" placeholder="0" class="w-full rounded-xl border border-masjid-green/15 px-4 py-3 text-sm focus:border-masjid-gold transition-colors">
+        </div>
+      </div>
+
+      <div class="mt-6 pt-6 border-t border-masjid-green/10">
+        <label class="block text-sm font-semibold text-masjid-green mb-2">Silver price today, per gram <span class="text-masjid-ink/40 font-normal">(optional &mdash; sets your nisab threshold, in your selected currency)</span></label>
+        <input type="number" min="0" inputmode="decimal" id="zSilverPrice" placeholder="e.g. 0.95" class="w-full sm:w-64 rounded-xl border border-masjid-green/15 px-4 py-3 text-sm focus:border-masjid-gold transition-colors">
+      </div>
+
+      <button id="zCalcBtn" class="btn-primary mt-8 bg-masjid-green text-masjid-cream font-display font-bold text-sm tracking-wide px-8 py-4 rounded-full shadow-layered hover:bg-masjid-greendeep">
+        Calculate Zakat
+      </button>
+
+      <div id="zResults" class="hidden mt-8 pt-8 border-t border-masjid-green/10 grid sm:grid-cols-3 gap-5">
+        <div class="bg-masjid-cream rounded-2xl p-5">
+          <p class="text-masjid-ink/50 text-xs font-semibold tracking-wide">ZAKATABLE WEALTH</p>
+          <p id="zTotal" class="font-display font-extrabold text-2xl text-masjid-green mt-2">0</p>
+        </div>
+        <div class="bg-masjid-cream rounded-2xl p-5">
+          <p class="text-masjid-ink/50 text-xs font-semibold tracking-wide">NISAB THRESHOLD</p>
+          <p id="zNisab" class="font-display font-extrabold text-2xl text-masjid-green mt-2">&mdash;</p>
+        </div>
+        <div class="bg-masjid-gold/95 rounded-2xl p-5">
+          <p class="text-masjid-greendeep/70 text-xs font-semibold tracking-wide">ZAKAT DUE (2.5%)</p>
+          <p id="zDue" class="font-display font-extrabold text-2xl text-masjid-greendeep mt-2">0</p>
+        </div>
+        <p id="zNote" class="sm:col-span-3 text-sm text-masjid-ink/60 leading-[1.7]"></p>
+      </div>
+
+      <p class="text-xs text-masjid-ink/40 mt-8 leading-[1.6]">This is a simple estimate for convenience, not a fatwa. Zakat rulings can vary with individual circumstances &mdash; for anything more complex, check with Sheikh Sulayman or a qualified scholar.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ DONATE ============ -->
+<section id="donate" class="relative islamic-radials grain py-24 md:py-32 overflow-hidden">
+  <div class="pattern-lattice absolute inset-0 opacity-30"></div>
+  <div class="relative max-w-4xl mx-auto px-4 text-center fade-up">
+    <span class="text-masjid-gold font-display font-bold text-xs tracking-[0.25em]">SADAQAH</span>
+    <h2 class="font-display font-extrabold text-masjid-cream text-3xl sm:text-4xl mt-4 tracking-[-0.02em]">Help Keep Us Running</h2>
+    <p class="text-masjid-cream/75 text-lg mt-5 leading-[1.7] max-w-2xl mx-auto">
+      We don't get funding from anywhere else &mdash; the lights, the food pantry, all of it comes from people like you. The Prophet (peace be upon him) said whoever builds a masjid for Allah's sake, Allah builds for him a house in Paradise. Even a small amount helps.
+    </p>
+    <a href="#contact" class="btn-primary inline-flex items-center gap-2 mt-10 bg-masjid-gold text-masjid-greendeep font-display font-bold text-sm tracking-wide px-8 py-4 rounded-full shadow-gold-glow hover:bg-masjid-goldlight">
+      Give Sadaqah
+    </a>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section id="contact" class="py-24 md:py-32 bg-masjid-cream">
+  <div class="max-w-2xl mx-auto px-4">
+    <div class="fade-up">
+      <span class="text-masjid-gold font-display font-bold text-xs tracking-[0.25em]">SAY SALAM</span>
+      <h2 class="font-display font-extrabold text-masjid-green text-3xl sm:text-4xl mt-4 tracking-[-0.02em]">Come By or Reach Out</h2>
+      <p class="text-masjid-ink/70 mt-5 leading-[1.7]">Got a question, want to volunteer, or just want to know when to show up for Fajr? Drop by or send us a note &mdash; we reply.</p>
+
+      <div class="space-y-5 mt-10">
+        <div class="flex items-start gap-4">
+          <div class="w-11 h-11 rounded-full bg-masjid-green/10 flex items-center justify-center flex-shrink-0">
+            <svg class="w-5 h-5 text-masjid-green" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a2 2 0 01-2.828 0l-4.243-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+          </div>
+          <div>
+            <p class="font-display font-bold text-masjid-green text-sm tracking-wide">ADDRESS</p>
+            <p class="text-masjid-ink/70 mt-1">615 E 180th St, Bronx, NY 10457</p>
+          </div>
+        </div>
+        <div class="flex items-start gap-4">
+          <div class="w-11 h-11 rounded-full bg-masjid-green/10 flex items-center justify-center flex-shrink-0">
+            <svg class="w-5 h-5 text-masjid-green" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+          </div>
+          <div>
+            <p class="font-display font-bold text-masjid-green text-sm tracking-wide">PHONE</p>
+            <p class="text-masjid-ink/70 mt-1">(914) 316-6264</p>
+          </div>
+        </div>
+        <div class="flex items-start gap-4">
+          <div class="w-11 h-11 rounded-full bg-masjid-green/10 flex items-center justify-center flex-shrink-0">
+            <svg class="w-5 h-5 text-masjid-green" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+          </div>
+          <div>
+            <p class="font-display font-bold text-masjid-green text-sm tracking-wide">EMAIL</p>
+            <div class="mt-1 space-y-1.5">
+              <p class="flex flex-wrap items-baseline gap-x-2">
+                <a href="mailto:info@masjidimammuqbil.org" class="text-masjid-ink/70 hover:text-masjid-gold transition-colors">info@masjidimammuqbil.org</a>
+                <span class="text-masjid-ink/40 text-xs">General</span>
+              </p>
+              <p class="flex flex-wrap items-baseline gap-x-2">
+                <a href="mailto:imam@masjidimammuqbil.org" class="text-masjid-ink/70 hover:text-masjid-gold transition-colors">imam@masjidimammuqbil.org</a>
+                <span class="text-masjid-ink/40 text-xs">Imam</span>
+              </p>
+              <p class="flex flex-wrap items-baseline gap-x-2">
+                <a href="mailto:donations@masjidimammuqbil.org" class="text-masjid-ink/70 hover:text-masjid-gold transition-colors">donations@masjidimammuqbil.org</a>
+                <span class="text-masjid-ink/40 text-xs">Donations</span>
+              </p>
+              <p class="flex flex-wrap items-baseline gap-x-2">
+                <a href="mailto:secretary@masjidimammuqbil.org" class="text-masjid-ink/70 hover:text-masjid-gold transition-colors">secretary@masjidimammuqbil.org</a>
+                <span class="text-masjid-ink/40 text-xs">Secretary</span>
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="mt-6 bg-white rounded-2xl border border-masjid-green/10 p-5 shadow-layered">
+        <p class="font-display font-bold text-masjid-green text-sm tracking-wide">GET DIRECTIONS</p>
+        <p class="text-masjid-ink/40 text-xs font-mono mt-1 tracking-wide">40.8493&deg; N, 73.8910&deg; W</p>
+        <div class="flex flex-wrap gap-3 mt-4">
+          <a href="https://www.google.com/maps/search/?api=1&query=40.8493259,-73.8909581" target="_blank" rel="noopener" class="btn-primary inline-flex items-center gap-2 bg-masjid-green text-masjid-cream text-xs font-display font-bold tracking-wide px-4 py-2.5 rounded-full hover:bg-masjid-greendeep">
+            <svg class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a2 2 0 01-2.828 0l-4.243-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+            Google Maps
+          </a>
+          <a href="https://maps.apple.com/?ll=40.8493259,-73.8909581&q=Masjid%20Imam%20Muqbil%20Al%20Wadi" target="_blank" rel="noopener" class="btn-primary inline-flex items-center gap-2 border border-masjid-green text-masjid-green text-xs font-display font-bold tracking-wide px-4 py-2.5 rounded-full hover:bg-masjid-green hover:text-masjid-cream">
+            <svg class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a2 2 0 01-2.828 0l-4.243-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+            Apple Maps
+          </a>
+        </div>
+      </div>
+
+      <div class="flex gap-3 mt-10">
+        <a href="#" aria-label="Facebook" class="btn-primary w-11 h-11 rounded-full bg-masjid-green text-masjid-cream flex items-center justify-center hover:bg-masjid-gold hover:text-masjid-greendeep">
+          <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M22 12.06C22 6.5 17.52 2 12 2S2 6.5 2 12.06c0 5 3.66 9.15 8.44 9.94v-7.03H7.9v-2.9h2.54V9.85c0-2.5 1.49-3.89 3.78-3.89 1.1 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56v1.88h2.78l-.44 2.9h-2.34V22c4.78-.8 8.44-4.94 8.44-9.94z"/></svg>
+        </a>
+        <a href="#" aria-label="Instagram" class="btn-primary w-11 h-11 rounded-full bg-masjid-green text-masjid-cream flex items-center justify-center hover:bg-masjid-gold hover:text-masjid-greendeep">
+          <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2c2.72 0 3.06.01 4.12.06 1.06.05 1.79.22 2.43.47.66.26 1.21.6 1.76 1.15.55.55.9 1.11 1.15 1.76.25.64.42 1.37.47 2.43.05 1.06.06 1.4.06 4.12s-.01 3.06-.06 4.12c-.05 1.06-.22 1.79-.47 2.43a4.9 4.9 0 01-1.15 1.76 4.9 4.9 0 01-1.76 1.15c-.64.25-1.37.42-2.43.47-1.06.05-1.4.06-4.12.06s-3.06-.01-4.12-.06c-1.06-.05-1.79-.22-2.43-.47a4.9 4.9 0 01-1.76-1.15 4.9 4.9 0 01-1.15-1.76c-.25-.64-.42-1.37-.47-2.43C2.01 15.06 2 14.72 2 12s.01-3.06.06-4.12c.05-1.06.22-1.79.47-2.43.26-.66.6-1.21 1.15-1.76a4.9 4.9 0 011.76-1.15c.64-.25 1.37-.42 2.43-.47C8.94 2.01 9.28 2 12 2zm0 5a5 5 0 100 10 5 5 0 000-10zm0 8.2a3.2 3.2 0 110-6.4 3.2 3.2 0 010 6.4zm5.2-8.4a1.2 1.2 0 100-2.4 1.2 1.2 0 000 2.4z"/></svg>
+        </a>
+        <a href="#" aria-label="YouTube" class="btn-primary w-11 h-11 rounded-full bg-masjid-green text-masjid-cream flex items-center justify-center hover:bg-masjid-gold hover:text-masjid-greendeep">
+          <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M23.5 6.2a3.02 3.02 0 00-2.12-2.14C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.38.56A3.02 3.02 0 00.5 6.2 31.6 31.6 0 000 12a31.6 31.6 0 00.5 5.8 3.02 3.02 0 002.12 2.14c1.88.56 9.38.56 9.38.56s7.5 0 9.38-.56a3.02 3.02 0 002.12-2.14A31.6 31.6 0 0024 12a31.6 31.6 0 00-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"/></svg>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="islamic-radials grain relative overflow-hidden">
+  <div class="pattern-lattice absolute inset-0 opacity-20"></div>
+  <div class="relative max-w-7xl mx-auto px-4 pt-20 pb-10 grid md:grid-cols-4 gap-10">
+    <div class="md:col-span-2">
+      <div class="flex items-center gap-3">
+        <img src="assets/logo-icon.png" alt="Masjid logo" class="h-20 w-20 object-contain" style="filter: drop-shadow(0 4px 10px rgba(0,0,0,0.35));">
+        <div class="leading-tight">
+          <p class="font-display font-bold text-masjid-cream tracking-wide">MASJID IMAM MUQBIL AL WADI</p>
+          <p class="font-arabic text-masjid-gold text-sm mt-0.5">مسجد الإمام مقبل الوادي</p>
+        </div>
+      </div>
+      <p class="text-masjid-cream/60 text-sm mt-6 leading-[1.7] max-w-sm">A small masjid in the Bronx trying to do right by our community, one prayer at a time. Come say salam.</p>
+    </div>
+    <div>
+      <p class="font-display font-bold text-masjid-gold text-xs tracking-[0.2em] mb-5">QUICK LINKS</p>
+      <ul class="space-y-3 text-sm text-masjid-cream/70">
+        <li><a href="#about" class="link-underline hover:text-masjid-gold transition-colors">About Us</a></li>
+        <li><a href="#prayer-times" class="link-underline hover:text-masjid-gold transition-colors">Prayer Times</a></li>
+        <li><a href="#programs" class="link-underline hover:text-masjid-gold transition-colors">Programs</a></li>
+        <li><a href="#events" class="link-underline hover:text-masjid-gold transition-colors">Events</a></li>
+        <li><a href="#donate" class="link-underline hover:text-masjid-gold transition-colors">Donate</a></li>
+      </ul>
+    </div>
+    <div>
+      <p class="font-display font-bold text-masjid-gold text-xs tracking-[0.2em] mb-5">CONTACT</p>
+      <ul class="space-y-3 text-sm text-masjid-cream/70">
+        <li><a href="https://www.google.com/maps/search/?api=1&query=40.8493259,-73.8909581" target="_blank" rel="noopener" class="link-underline hover:text-masjid-gold transition-colors">615 E 180th St, Bronx, NY 10457</a></li>
+        <li><a href="tel:+19143166264" class="link-underline hover:text-masjid-gold transition-colors">(914) 316-6264</a></li>
+        <li><a href="mailto:info@masjidimammuqbil.org" class="link-underline hover:text-masjid-gold transition-colors">info@masjidimammuqbil.org</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="relative border-t border-masjid-cream/10">
+    <div class="max-w-7xl mx-auto px-4 py-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-masjid-cream/50">
+      <p>&copy; <span id="year"></span> Masjid Imam Muqbil Al Wadi Inc. All rights reserved.</p>
+      <p>Worship &middot; Knowledge &middot; Community &middot; Service</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  const menuBtn = document.getElementById('menuBtn');
+  const mobileMenu = document.getElementById('mobileMenu');
+  menuBtn.addEventListener('click', () => {
+    const isOpen = !mobileMenu.classList.contains('hidden');
+    mobileMenu.classList.toggle('hidden');
+    mobileMenu.classList.toggle('flex');
+    menuBtn.setAttribute('aria-expanded', String(!isOpen));
+  });
+  mobileMenu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+    mobileMenu.classList.add('hidden');
+    mobileMenu.classList.remove('flex');
+  }));
+
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('in-view'); });
+  }, { threshold: 0.15 });
+  document.querySelectorAll('.fade-up').forEach(el => io.observe(el));
+
+  const navbar = document.getElementById('navbar');
+  window.addEventListener('scroll', () => {
+    if (window.scrollY > 12) navbar.classList.add('shadow-layered');
+    else navbar.classList.remove('shadow-layered');
+  });
+
+  (() => {
+    // Live Qur'an + Hadith rotator. Hadith text comes from AhmedBaset/hadith-json
+    // (a mirror of the authentic Sahih al-Bukhari collection, full unabridged
+    // Arabic + standard English translation). Qur'an text comes from
+    // api.alquran.cloud (Uthmani Arabic script + the Saheeh International
+    // English translation). Nothing here is generated text — everything is
+    // fetched live from these sources at display time.
+    const HADITH_BASE = 'https://cdn.jsdelivr.net/gh/AhmedBaset/hadith-json@main/db/by_chapter/the_9_books/bukhari';
+    const CHAPTER_COUNT = 97;
+    const QURAN_API = 'https://api.alquran.cloud/v1/ayah';
+    const AYAH_COUNT = 6236;
+    const ROTATE_MS = 30000;
+
+    const arabicEl = document.getElementById('hadithArabic');
+    if (!arabicEl) return;
+    const englishEl = document.getElementById('hadithEnglish');
+    const contentEl = document.getElementById('hadithContent');
+    const refEl = document.getElementById('hadithRef');
+    const typeEl = document.getElementById('hadithType');
+    const progressEl = document.getElementById('hadithProgress');
+    const pauseBtn = document.getElementById('hadithPause');
+    const pauseIcon = document.getElementById('hadithPauseIcon');
+    const playIcon = document.getElementById('hadithPlayIcon');
+    const nextBtn = document.getElementById('hadithNext');
+
+    const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    let paused = false;
+    let timer = null;
+    const seenChapters = [];
+    const chapterCache = {};
+
+    function randomChapterNumber() {
+      let n;
+      do { n = Math.floor(Math.random() * CHAPTER_COUNT) + 1; } while (seenChapters.includes(n));
+      seenChapters.push(n);
+      if (seenChapters.length > 15) seenChapters.shift();
+      return n;
+    }
+
+    async function loadChapter(number) {
+      if (chapterCache[number]) return chapterCache[number];
+      const res = await fetch(`${HADITH_BASE}/${number}.json`);
+      if (!res.ok) throw new Error('chapter not found');
+      const data = await res.json();
+      chapterCache[number] = data;
+      return data;
+    }
+
+    function cleanText(text) {
+      return text.replace(/\(?\s*ﷺ\s*\)?/g, '(peace be upon him)');
+    }
+
+    async function fetchHadith() {
+      const chapter = await loadChapter(randomChapterNumber());
+      const hadiths = chapter.hadiths;
+      if (!hadiths || !hadiths.length) throw new Error('chapter empty');
+      const h = hadiths[Math.floor(Math.random() * hadiths.length)];
+      const narrator = h.english.narrator ? `${h.english.narrator} ` : '';
+      return {
+        type: 'HADITH',
+        arabic: h.arabic,
+        english: cleanText(`${narrator}${h.english.text}`),
+        reference: `SAHIH AL-BUKHARI · HADITH ${h.idInBook}`,
+      };
+    }
+
+    async function fetchAyah() {
+      const n = Math.floor(Math.random() * AYAH_COUNT) + 1;
+      const res = await fetch(`${QURAN_API}/${n}/editions/quran-uthmani,en.sahih`);
+      if (!res.ok) throw new Error('ayah not found');
+      const data = await res.json();
+      const [ar, en] = data.data;
+      if (!ar || !en) throw new Error('ayah missing');
+      return {
+        type: 'QUR’AN',
+        arabic: ar.text,
+        english: cleanText(en.text),
+        reference: `QUR'AN · ${en.surah.englishName.toUpperCase()} ${en.surah.number}:${en.numberInSurah}`,
+      };
+    }
+
+    async function fetchReflection() {
+      return Math.random() < 0.5 ? fetchHadith() : fetchAyah();
+    }
+
+    async function showNextHadith(attemptsLeft = 5) {
+      if (attemptsLeft <= 0) {
+        englishEl.textContent = "We're having trouble reaching our source right now. Please check back in a moment.";
+        return;
+      }
+      try {
+        const h = await fetchReflection();
+        if (contentEl) contentEl.style.opacity = '0';
+        setTimeout(() => {
+          arabicEl.textContent = h.arabic;
+          englishEl.textContent = h.english;
+          refEl.textContent = h.reference;
+          if (typeEl) typeEl.textContent = h.type;
+          if (contentEl) contentEl.style.opacity = '1';
+        }, 250);
+      } catch (e) {
+        showNextHadith(attemptsLeft - 1);
+      }
+    }
+
+    function startProgressBar() {
+      if (!progressEl || reduceMotion) return;
+      progressEl.style.transition = 'none';
+      progressEl.style.transform = 'scaleX(0)';
+      void progressEl.offsetWidth;
+      progressEl.style.transition = `transform ${ROTATE_MS}ms linear`;
+      progressEl.style.transform = 'scaleX(1)';
+    }
+
+    function scheduleNext() {
+      clearTimeout(timer);
+      if (paused) return;
+      startProgressBar();
+      timer = setTimeout(() => {
+        showNextHadith();
+        scheduleNext();
+      }, ROTATE_MS);
+    }
+
+    pauseBtn.addEventListener('click', () => {
+      paused = !paused;
+      pauseBtn.setAttribute('aria-pressed', String(paused));
+      pauseIcon.classList.toggle('hidden', paused);
+      playIcon.classList.toggle('hidden', !paused);
+      if (paused) {
+        clearTimeout(timer);
+        if (progressEl) progressEl.style.transition = 'none';
+      } else {
+        scheduleNext();
+      }
+    });
+
+    nextBtn.addEventListener('click', () => {
+      showNextHadith();
+      if (!paused) scheduleNext();
+    });
+
+    showNextHadith();
+    if (!paused) scheduleNext();
+  })();
+
+  (() => {
+    // Hijri date + Ramadan countdown, computed entirely client-side via the
+    // browser's built-in Islamic (Umm al-Qura) calendar — no external API,
+    // always in sync with the visitor's clock. The Ramadan date is a
+    // calendar estimate; actual start may shift by a day with moon sighting.
+    const dateEl = document.getElementById('hijriDate');
+    const countdownEl = document.getElementById('ramadanCountdown');
+    if (!dateEl) return;
+
+    const hijriFmt = new Intl.DateTimeFormat('en-US-u-ca-islamic-umalqura', { day: 'numeric', month: 'long', year: 'numeric' });
+    const partsFmt = new Intl.DateTimeFormat('en-US-u-ca-islamic-umalqura', { day: 'numeric', month: 'numeric', year: 'numeric' });
+
+    function getHijriParts(date) {
+      const parts = partsFmt.formatToParts(date);
+      const get = (t) => parts.find((p) => p.type === t).value;
+      return { day: parseInt(get('day'), 10), month: parseInt(get('month'), 10), year: get('year') };
+    }
+
+    try {
+      const today = new Date();
+      dateEl.textContent = hijriFmt.format(today).replace(/\s*AH\s*$/, '') + ' AH';
+
+      const todayParts = getHijriParts(today);
+      if (todayParts.month === 9) {
+        countdownEl.textContent = `• Ramadan Mubarak — Day ${todayParts.day}`;
+      } else {
+        const cursor = new Date(today);
+        cursor.setHours(0, 0, 0, 0);
+        let daysAway = null;
+        for (let i = 0; i < 400; i++) {
+          const p = getHijriParts(cursor);
+          if (p.month === 9 && p.day === 1) { daysAway = i; break; }
+          cursor.setDate(cursor.getDate() + 1);
+        }
+        if (daysAway !== null) {
+          countdownEl.textContent = `• ${daysAway} day${daysAway === 1 ? '' : 's'} until Ramadan`;
+        }
+      }
+    } catch (e) {
+      dateEl.textContent = '';
+    }
+  })();
+
+  (() => {
+    // Live Adhan (call to prayer) times from the Aladhan API, calculated
+    // for the masjid's exact coordinates using the ISNA method — the
+    // standard used by most North American masajid. These are the raw
+    // astronomically-calculated times, shown alongside (not replacing) the
+    // masjid's fixed Iqama schedule, since congregation start times are a
+    // community decision, not something an algorithm should set. Cached in
+    // localStorage for the day so we don't refetch on every page view.
+    const els = {
+      Fajr: document.getElementById('adhanFajr'),
+      Dhuhr: document.getElementById('adhanDhuhr'),
+      Asr: document.getElementById('adhanAsr'),
+      Maghrib: document.getElementById('adhanMaghrib'),
+      Isha: document.getElementById('adhanIsha'),
+    };
+    const metaEl = document.getElementById('adhanMeta');
+    if (!els.Fajr) return;
+
+    const LAT = 40.8493259;
+    const LON = -73.8909581;
+    const METHOD = 2; // ISNA
+
+    function to12Hour(hhmm) {
+      const [h, m] = hhmm.split(':').map(Number);
+      const period = h >= 12 ? 'PM' : 'AM';
+      const hour12 = h % 12 === 0 ? 12 : h % 12;
+      return `${hour12}:${String(m).padStart(2, '0')} ${period}`;
+    }
+
+    function render(timings) {
+      Object.keys(els).forEach((key) => {
+        if (timings[key]) els[key].textContent = 'Adhan ' + to12Hour(timings[key]);
+      });
+      if (metaEl) metaEl.textContent = "Adhan times calculated for our location (ISNA method) — Iqama is always a bit after.";
+    }
+
+    const todayKey = new Date().toISOString().slice(0, 10);
+    const cacheKey = 'adhanTimes_' + todayKey;
+
+    try {
+      const cached = localStorage.getItem(cacheKey);
+      if (cached) {
+        render(JSON.parse(cached));
+      }
+    } catch (e) { /* localStorage unavailable — fall through to fetch */ }
+
+    fetch(`https://api.aladhan.com/v1/timings?latitude=${LAT}&longitude=${LON}&method=${METHOD}`)
+      .then((res) => { if (!res.ok) throw new Error('bad response'); return res.json(); })
+      .then((data) => {
+        const t = data.data.timings;
+        render(t);
+        try { localStorage.setItem(cacheKey, JSON.stringify(t)); } catch (e) { /* ignore */ }
+      })
+      .catch(() => {
+        if (metaEl && !metaEl.textContent) {
+          metaEl.textContent = "Couldn't load today's Adhan times — the Iqama schedule above is still accurate.";
+        }
+      });
+  })();
+
+  (() => {
+    // Simple Zakat estimator: 2.5% of zakatable wealth above the nisab
+    // threshold (612.36g of silver — the lower, more commonly recommended
+    // standard). All figures the user enters; nothing is stored or sent
+    // anywhere, the calculation happens entirely in the browser.
+    const calcBtn = document.getElementById('zCalcBtn');
+    if (!calcBtn) return;
+    const ids = ['zCash', 'zGoldSilver', 'zInvestments', 'zBusiness', 'zReceivables', 'zDebts', 'zSilverPrice'];
+    const fields = Object.fromEntries(ids.map((id) => [id, document.getElementById(id)]));
+    const currencyEl = document.getElementById('zCurrency');
+
+    // Replace the short fallback currency list with every ISO 4217 currency
+    // the browser knows about, using native Intl data (no hardcoded list to
+    // maintain, and it's always accurate to the visitor's browser).
+    if (currencyEl && typeof Intl.supportedValuesOf === 'function') {
+      try {
+        const codes = Intl.supportedValuesOf('currency');
+        const names = new Intl.DisplayNames(['en'], { type: 'currency' });
+        const options = codes
+          .map((code) => ({ code, name: names.of(code) || code }))
+          .sort((a, b) => a.code.localeCompare(b.code));
+        currencyEl.innerHTML = options
+          .map((o) => `<option value="${o.code}"${o.code === 'USD' ? ' selected' : ''}>${o.code} &mdash; ${o.name}</option>`)
+          .join('');
+      } catch (e) {
+        // Leave the built-in fallback list of common currencies in place.
+      }
+    }
+
+    const resultsEl = document.getElementById('zResults');
+    const totalEl = document.getElementById('zTotal');
+    const nisabEl = document.getElementById('zNisab');
+    const dueEl = document.getElementById('zDue');
+    const noteEl = document.getElementById('zNote');
+    const SILVER_NISAB_GRAMS = 612.36;
+    const ZAKAT_RATE = 0.025;
+
+    function fmt(n) {
+      const currency = currencyEl ? currencyEl.value : 'USD';
+      try {
+        return new Intl.NumberFormat('en-US', { style: 'currency', currency }).format(n);
+      } catch (e) {
+        return currency + ' ' + n.toLocaleString('en-US', { maximumFractionDigits: 2 });
+      }
+    }
+    const num = (el) => Math.max(0, parseFloat(el.value) || 0);
+
+    calcBtn.addEventListener('click', () => {
+      const assets = num(fields.zCash) + num(fields.zGoldSilver) + num(fields.zInvestments) + num(fields.zBusiness) + num(fields.zReceivables);
+      const debts = num(fields.zDebts);
+      const total = Math.max(0, assets - debts);
+      const silverPrice = num(fields.zSilverPrice);
+      const nisab = silverPrice > 0 ? silverPrice * SILVER_NISAB_GRAMS : null;
+
+      totalEl.textContent = fmt(total);
+
+      if (nisab !== null) {
+        nisabEl.textContent = fmt(nisab);
+        if (total >= nisab) {
+          dueEl.textContent = fmt(total * ZAKAT_RATE);
+          noteEl.textContent = "You're above the nisab threshold, so zakat is due on this wealth.";
+        } else {
+          dueEl.textContent = fmt(0);
+          noteEl.textContent = "You're below the nisab threshold, so zakat isn't obligatory this year — though voluntary sadaqah is always welcome.";
+        }
+      } else {
+        nisabEl.textContent = 'Enter silver price';
+        dueEl.textContent = fmt(total * ZAKAT_RATE);
+        noteEl.textContent = "Add today's silver price above to check this against the nisab threshold — for now, this is simply 2.5% of your total.";
+      }
+
+      resultsEl.classList.remove('hidden');
+      resultsEl.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    });
+  })();
+</script>
+</body>
+</html>
